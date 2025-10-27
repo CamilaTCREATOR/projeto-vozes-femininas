@@ -1,0 +1,212 @@
+:root {
+    --cor-primaria: #6d4b94;
+    --cor-secundaria: #f4f0f8;
+    --cor-texto: #333;
+    --cor-borda: #ccc;
+    --cor-erro: #d9534f;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.75rem;
+    color: var(--cor-primaria);
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    border-bottom: 2px solid var(--cor-primaria);
+    padding-bottom: 5px;
+    margin-top: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+header, main, footer {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+header {
+    background-color: #fff;
+    border-bottom: 2px solid var(--cor-primaria);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+main {
+    flex-grow: 1;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 1.5rem;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--cor-primaria);
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #000;
+    border-bottom-color: var(--cor-primaria);
+}
+
+.profiles-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.profile-card {
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.profile-card strong {
+    color: var(--cor-primaria);
+}
+
+.profile-card p {
+    font-size: 0.95em;
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+}
+
+form {
+    max-width: 600px;
+    margin-top: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input[type="text"]:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 5px rgba(109, 75, 148, 0.3);
+}
+
+button[type="submit"] {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+    background-color: #5a3d7e;
+}
+
+.form-group .error-message {
+    color: var(--cor-erro);
+    font-size: 0.9em;
+    font-weight: 600;
+    display: block;
+    min-height: 1.2em;
+    margin-top: 5px;
+}
+
+.form-group .input-error {
+    border-color: var(--cor-erro) !important;
+    background-color: #fceeee;
+}
+
+.form-group .input-error:focus {
+     box-shadow: 0 0 5px rgba(217, 83, 79, 0.3);
+}
+
+.profile-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    object-position: top; 
+    border-radius: 8px 8px 0 0; 
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--cor-primaria);
+}
